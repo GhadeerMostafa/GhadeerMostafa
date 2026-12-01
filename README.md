@@ -1,3 +1,4 @@
+### Developer: Ghadeer Mostafa (he/him)
 ### 🔬 Featured Project
 
 > ### 🚀 [Multi-Resolution Attention-Guided Neural Cleaner (EEG-MRANC)](https://github.com/GhadeerMostafa/EEG-MRANC)
