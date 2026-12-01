@@ -1,5 +1,5 @@
-### Developer: Ghadeer Mostafa **(he/him)**.
-AI & Biomedical Signal Processing Researcher
+### Developer: Ghadeer Mostafa **(he/him)**
+AI & Biomedical Signal Processing Researcher.
 
 ### 🔬 Featured Project
 
